@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bagh-Chal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <span class="logo">
+      <img src="img.png" alt="Bagh-Chal Logo">
+    </span>
+    <a href="#" id="rulesBtn"><h3>Rules</h3></a>
+  </nav>
+
+  <div class="game-container">
+
+    
+    <div id="rules">
+      <div class="rules-content">
+        <button class="close-btn" id="closeRules">X</button>
+        <h2>Game Rules</h2>
+        <ul>
+          <li>The game is played on a 5 × 5 board.</li>
+          <li>Two players: Tigers (4) and Goats (20).</li>
+          <li>Tigers start on the four corner points of the board.</li>
+          <li>Goats are placed one by one on empty intersections at the start of the game.</li>
+          <li>After all goats are placed, goats can move one step to an adjacent empty point.</li>
+          <li>Tigers can move one step to an adjacent empty point.</li>
+          <li>Tigers capture goats by jumping over a goat to an empty point.</li>
+          <li>Captured goats are removed from the board.</li>
+          <li>Multiple captures in a single turn are not allowed.</li>
+          <li>Tigers win if they capture 5 goats.</li>
+          <li>Goats win if all tigers are blocked and cannot move.</li>
+          
+        </ul>
+      </div>
+    </div>
+
+    
+    <div class="board-wrapper">
+      <svg id="boardLayer" width="500" height="500"></svg>
+      <svg id="piecesLayer" width="500" height="500"></svg>
+      <svg id="hitLayer" width="500" height="500"></svg>
+    </div>
+
+  </div>
+
+  <div class="gameinfo">
+    <span id="goatcaptured">Goats Captured: 0</span>
+    <span id="goatplaced">Goats Placed: 0</span>
+    <span id="turn">Turn: Goat</span>
+  </div>
+
+  <div id="winnerOverlay" class="winner-overlay" style="display:none;">
+    <div class="winner-box">
+      <h2 id="winnerText">Player Won!</h2>
+      <button id="resetBtn">Reset Game</button>
+    </div>
+  </div>
+
+  <script src="client.js"></script>
+  
+</body>
+</html>
